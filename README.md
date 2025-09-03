@@ -58,7 +58,7 @@ Apoie nosso projeto no [Apoia-se](apoia.se/teomewhy)
 
 Pessoas participantes:
 
-- Bruno Corrêa
+- Bruno S. Corrêa
 - Igor Dammous
 - Infoslack
 - Leo Medeiros
